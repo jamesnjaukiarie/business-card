@@ -1,0 +1,448 @@
+/* 
+        ============================================
+        BODY STYLES - The Overall Page Background
+        ============================================
+        */
+        body {
+            /* font-family: Sets the default font for all text on the page */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+            /* background: Creates a beautiful gradient background that transitions from purple to pink */
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            
+            /* display: flex - Makes the body a flexbox container (modern layout system) */
+            display: flex;
+            
+            /* justify-content: center - Centers content horizontally */
+            justify-content: center;
+            
+            /* align-items: center - Centers content vertically */
+            align-items: center;
+            
+            /* min-height: 100vh - Makes body at least full viewport height (100vh = 100% of browser height) */
+            min-height: 100vh;
+            
+            /* margin: 0 - Removes default browser margins */
+            margin: 0;
+            
+            /* padding: 20px - Adds breathing room on mobile devices */
+            padding: 20px;
+        }
+
+        /* 
+        ============================================
+        CARD CONTAINER - The Main Business Card
+        ============================================
+        */
+        .card {
+            /* background: White background for the card */
+            background: #ffffff;
+            
+            /* border-radius: Rounds the corners (15px radius) */
+            border-radius: 15px;
+            
+            /* box-shadow: Creates a shadow effect for depth 
+               Format: horizontal-offset vertical-offset blur-radius color
+               rgba(0,0,0,0.2) = black at 20% opacity */
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            
+            /* max-width: Card won't get wider than 900px */
+            max-width: 900px;
+            
+            /* width: 100% - Card takes full available width up to max-width */
+            width: 100%;
+            
+            /* overflow: hidden - Clips content that goes outside the card */
+            overflow: hidden;
+            
+            /* display: grid - Uses CSS Grid for layout (powerful 2D layout system) */
+            display: grid;
+            
+            /* grid-template-columns: Creates 2 columns - 350px left, rest (1fr) right */
+            grid-template-columns: 350px 1fr;
+            
+            /* transition: Smooth animation when properties change (0.3 seconds) */
+            transition: transform 0.3s ease;
+        }
+
+        /* 
+        HOVER EFFECT - When mouse hovers over card
+        */
+        .card:hover {
+            /* transform: scale - Slightly enlarges the card (1.02 = 2% bigger) */
+            transform: scale(1.02);
+        }
+
+        /* 
+        ============================================
+        LEFT SIDE - Profile Section with Gradient
+        ============================================
+        */
+        .profile-side {
+            /* background: Beautiful gradient from pink to purple */
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            
+            /* padding: Space inside (40px top/bottom, 30px left/right) */
+            padding: 40px 30px;
+            
+            /* display: flex - Makes this a flexbox container */
+            display: flex;
+            
+            /* flex-direction: column - Stacks children vertically */
+            flex-direction: column;
+            
+            /* align-items: center - Centers children horizontally */
+            align-items: center;
+            
+            /* justify-content: center - Centers children vertically */
+            justify-content: center;
+            
+            /* text-align: center - Centers text */
+            text-align: center;
+            
+            /* color: White text */
+            color: #ffffff;
+        }
+
+        /* 
+        PROFILE IMAGE STYLES
+        */
+        .profile-image {
+            /* width & height: Square image (180px × 180px) */
+            width: 180px;
+            height: 180px;
+            
+            /* border-radius: 50% makes it a perfect circle */
+            border-radius: 50%;
+            
+            /* border: 5px solid white border around image */
+            border: 5px solid #ffffff;
+            
+            /* box-shadow: Adds glow effect around image */
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            
+            /* object-fit: cover - Ensures image fills the circle without distortion */
+            object-fit: cover;
+            
+            /* margin-bottom: Space below image */
+            margin-bottom: 20px;
+        }
+
+        /* 
+        NAME HEADING
+        */
+        .profile-side h1 {
+            /* font-size: Large text (32px) */
+            font-size: 32px;
+            
+            /* margin: Space above and below */
+            margin: 0 0 10px 0;
+            
+            /* font-weight: Bold text (700 = bold) */
+            font-weight: 700;
+            
+            /* text-shadow: Subtle shadow behind text for depth */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 
+        JOB TITLE
+        */
+        .job-title {
+            /* font-size: Medium text */
+            font-size: 18px;
+            
+            /* margin-bottom: Space below */
+            margin-bottom: 30px;
+            
+            /* opacity: Slightly transparent (0.95 = 95% visible) */
+            opacity: 0.95;
+            
+            /* font-weight: Semi-bold */
+            font-weight: 500;
+        }
+
+        /* 
+        PRIMARY CTA (Call-to-Action) BUTTON
+        */
+        .primary-cta {
+            /* display: inline-flex - Inline flexbox for button content */
+            display: inline-flex;
+            
+            /* align-items: center - Vertically centers icon and text */
+            align-items: center;
+            
+            /* gap: 10px space between icon and text */
+            gap: 10px;
+            
+            /* background: White button */
+            background: #ffffff;
+            
+            /* color: Purple text matching the gradient */
+            color: #764ba2;
+            
+            /* padding: Space inside button (12px top/bottom, 30px left/right) */
+            padding: 12px 30px;
+            
+            /* border-radius: Rounded corners */
+            border-radius: 25px;
+            
+            /* text-decoration: none - Removes underline from link */
+            text-decoration: none;
+            
+            /* font-weight: Bold text */
+            font-weight: 600;
+            
+            /* font-size: Text size */
+            font-size: 16px;
+            
+            /* transition: Smooth animation on hover */
+            transition: all 0.3s ease;
+            
+            /* box-shadow: Shadow for depth */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 
+        BUTTON HOVER EFFECT
+        */
+        .primary-cta:hover {
+            /* transform: translateY - Moves button up 2px */
+            transform: translateY(-2px);
+            
+            /* box-shadow: Larger shadow on hover */
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* 
+        ============================================
+        RIGHT SIDE - Contact Info and Skills
+        ============================================
+        */
+        .info-side {
+            /* padding: Space inside */
+            padding: 40px;
+            
+            /* display: flex with column direction */
+            display: flex;
+            flex-direction: column;
+            
+            /* justify-content: space-between - Spreads content evenly */
+            justify-content: space-between;
+        }
+
+        /* 
+        SECTION HEADINGS (Contact, Skills, etc.)
+        */
+        .info-side h2 {
+            /* color: Dark gray */
+            color: #333333;
+            
+            /* font-size: Medium-large */
+            font-size: 24px;
+            
+            /* margin: Space below */
+            margin: 0 0 20px 0;
+            
+            /* border-left: Colorful accent bar on left */
+            border-left: 4px solid #f5576c;
+            
+            /* padding-left: Space between border and text */
+            padding-left: 15px;
+        }
+
+        /* 
+        CONTACT INFO LIST
+        */
+        .contact-info {
+            /* list-style: none - Removes bullet points */
+            list-style: none;
+            
+            /* padding: 0 - Removes default padding */
+            padding: 0;
+            
+            /* margin: Space below list */
+            margin: 0 0 30px 0;
+        }
+
+        .contact-info li {
+            /* display: flex - Makes each list item a flexbox */
+            display: flex;
+            
+            /* align-items: center - Vertically centers icon and text */
+            align-items: center;
+            
+            /* margin: Space below each item */
+            margin-bottom: 15px;
+            
+            /* color: Medium gray text */
+            color: #555555;
+            
+            /* font-size: Text size */
+            font-size: 16px;
+        }
+
+        .contact-info li i {
+            /* width: Fixed width for icons so text aligns */
+            width: 25px;
+            
+            /* color: Purple icon color */
+            color: #764ba2;
+            
+            /* font-size: Icon size */
+            font-size: 18px;
+            
+            /* margin-right: Space after icon */
+            margin-right: 12px;
+        }
+
+        /* 
+        SKILLS SECTION
+        */
+        .skills-list {
+            /* display: grid - Grid layout for skills */
+            display: grid;
+            
+            /* grid-template-columns: repeat(2, 1fr) - 2 equal columns */
+            grid-template-columns: repeat(2, 1fr);
+            
+            /* gap: Space between grid items */
+            gap: 12px;
+            
+            /* list-style: none - No bullet points */
+            list-style: none;
+            
+            /* padding: 0 - No padding */
+            padding: 0;
+            
+            /* margin: Space below */
+            margin: 0 0 30px 0;
+        }
+
+        .skills-list li {
+            /* background: Light purple background */
+            background: #f8f5ff;
+            
+            /* padding: Space inside each skill tag */
+            padding: 10px 15px;
+            
+            /* border-radius: Rounded corners */
+            border-radius: 8px;
+            
+            /* color: Purple text */
+            color: #764ba2;
+            
+            /* font-size: Text size */
+            font-size: 14px;
+            
+            /* font-weight: Semi-bold */
+            font-weight: 600;
+            
+            /* border-left: Accent bar */
+            border-left: 3px solid #f5576c;
+            
+            /* transition: Smooth hover effect */
+            transition: all 0.3s ease;
+        }
+
+        /* 
+        SKILL HOVER EFFECT
+        */
+        .skills-list li:hover {
+            /* background: Darker purple on hover */
+            background: #764ba2;
+            
+            /* color: White text on hover */
+            color: #ffffff;
+            
+            /* transform: translateX - Moves right 5px */
+            transform: translateX(5px);
+        }
+
+        /* 
+        SOCIAL LINKS SECTION
+        */
+        .social-links {
+            /* display: flex - Flexbox for horizontal layout */
+            display: flex;
+            
+            /* gap: Space between links */
+            gap: 15px;
+            
+            /* flex-wrap: wrap - Wraps to next line if needed */
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            /* display: inline-flex - Inline flexbox for icon and text */
+            display: inline-flex;
+            
+            /* align-items: center - Centers content vertically */
+            align-items: center;
+            
+            /* gap: Space between icon and text */
+            gap: 8px;
+            
+            /* color: Dark gray text */
+            color: #333333;
+            
+            /* text-decoration: none - No underline */
+            text-decoration: none;
+            
+            /* font-size: Text size */
+            font-size: 14px;
+            
+            /* padding: Space inside link */
+            padding: 8px 15px;
+            
+            /* border: 2px border */
+            border: 2px solid #e0e0e0;
+            
+            /* border-radius: Rounded corners */
+            border-radius: 20px;
+            
+            /* transition: Smooth hover effect */
+            transition: all 0.3s ease;
+        }
+
+        /* 
+        SOCIAL LINK HOVER EFFECT
+        */
+        .social-links a:hover {
+            /* border-color: Purple border on hover */
+            border-color: #764ba2;
+            
+            /* color: Purple text on hover */
+            color: #764ba2;
+            
+            /* background: Light purple background */
+            background: #f8f5ff;
+            
+            /* transform: translateY - Moves up 2px */
+            transform: translateY(-2px);
+        }
+
+        /* 
+        ============================================
+        RESPONSIVE DESIGN - Mobile Devices
+        ============================================
+        @media: Applies styles only when screen is 768px or smaller
+        */
+        @media (max-width: 768px) {
+            .card {
+                /* grid-template-columns: 1fr - Single column on mobile */
+                grid-template-columns: 1fr;
+            }
+            
+            .info-side {
+                /* padding: Less padding on mobile */
+                padding: 30px 20px;
+            }
+            
+            .skills-list {
+                /* grid-template-columns: 1fr - Single column for skills on mobile */
+                grid-template-columns: 1fr;
+            }
+        }
+  
+        
